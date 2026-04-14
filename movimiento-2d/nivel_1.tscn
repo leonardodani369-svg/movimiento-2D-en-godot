@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://mgwto72hyg15"]
+
+[ext_resource type="PackedScene" uid="uid://m5ce2rnihrkc" path="res://player.tscn" id="1_xi31o"]
+[ext_resource type="Texture2D" uid="uid://c2usqcu57lgn0" path="res://Sprites/suelo.png" id="2_eciuy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eciuy"]
+size = Vector2(3776.015, 74.73071)
+
+[node name="Nivel1" type="Node2D" unique_id=2094138050]
+
+[node name="Player" parent="." unique_id=1457607495 instance=ExtResource("1_xi31o")]
+position = Vector2(29, 221)
+
+[node name="suelo" type="StaticBody2D" parent="." unique_id=1482133464]
+
+[node name="Sprite2D" type="Sprite2D" parent="suelo" unique_id=1826935188]
+position = Vector2(240.99998, 263.5)
+scale = Vector2(0.30404985, 0.24183017)
+texture = ExtResource("2_eciuy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="suelo" unique_id=1641918301]
+position = Vector2(242.50002, 253.34967)
+scale = Vector2(0.12897193, 0.16993472)
+shape = SubResource("RectangleShape2D_eciuy")
